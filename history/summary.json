@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
-    "time": 387,
-    "timeDay": 209,
-    "timeWeek": 349,
-    "timeMonth": 403,
-    "timeYear": 388,
+    "time": 386,
+    "timeDay": 454,
+    "timeWeek": 359,
+    "timeMonth": 384,
+    "timeYear": 387,
     "dailyMinutesDown": {
       "2026-01-14": 21,
       "2026-06-30": 304
@@ -32,10 +32,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 305,
-    "timeDay": 386,
-    "timeWeek": 384,
-    "timeMonth": 367,
-    "timeYear": 311,
+    "timeDay": 518,
+    "timeWeek": 406,
+    "timeMonth": 374,
+    "timeYear": 312,
     "dailyMinutesDown": {
       "2026-01-14": 21
     }
@@ -52,10 +52,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
     "time": 586,
-    "timeDay": 1318,
-    "timeWeek": 625,
-    "timeMonth": 479,
-    "timeYear": 608,
+    "timeDay": 609,
+    "timeWeek": 623,
+    "timeMonth": 486,
+    "timeYear": 609,
     "dailyMinutesDown": {
       "2026-02-04": 45,
       "2026-04-15": 130,
@@ -74,10 +74,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 561,
-    "timeDay": 447,
-    "timeWeek": 419,
-    "timeMonth": 451,
-    "timeYear": 587,
+    "timeDay": 445,
+    "timeWeek": 414,
+    "timeMonth": 452,
+    "timeYear": 588,
     "dailyMinutesDown": {
       "2026-10-23": 330
     }
@@ -88,18 +88,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/chatwoot.ambler.kr.ico",
     "slug": "chatwoot-ambler-kr",
     "status": "down",
-    "uptime": "21.03%",
+    "uptime": "21.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 145,
-    "timeDay": 68,
-    "timeWeek": 59,
+    "timeDay": 43,
+    "timeWeek": 56,
     "timeMonth": 61,
-    "timeYear": 120,
+    "timeYear": 119,
     "dailyMinutesDown": {
-      "2026-12-24": 244,
+      "2026-12-25": 231,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -462,8 +463,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -478,10 +478,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 247,
-    "timeDay": 243,
-    "timeWeek": 290,
-    "timeMonth": 289,
-    "timeYear": 258,
+    "timeDay": 129,
+    "timeWeek": 266,
+    "timeMonth": 283,
+    "timeYear": 257,
     "dailyMinutesDown": {
       "2026-01-14": 21
     }
@@ -497,11 +497,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 2300,
-    "timeDay": 590,
-    "timeWeek": 2290,
-    "timeMonth": 2010,
-    "timeYear": 2790,
+    "time": 2296,
+    "timeDay": 233,
+    "timeWeek": 1799,
+    "timeMonth": 1899,
+    "timeYear": 2781,
     "dailyMinutesDown": {
       "2026-01-14": 21
     }
@@ -517,11 +517,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 271,
-    "timeDay": 152,
-    "timeWeek": 356,
-    "timeMonth": 280,
-    "timeYear": 268,
+    "time": 272,
+    "timeDay": 484,
+    "timeWeek": 350,
+    "timeMonth": 281,
+    "timeYear": 269,
     "dailyMinutesDown": {}
   },
   {
@@ -531,15 +531,15 @@
     "slug": "rssbridge-ambler-kr",
     "status": "up",
     "uptime": "99.76%",
-    "uptimeDay": "68.45%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "91.29%",
     "uptimeMonth": "98.00%",
     "uptimeYear": "98.71%",
-    "time": 2951,
-    "timeDay": 10946,
-    "timeWeek": 3690,
-    "timeMonth": 2088,
-    "timeYear": 2768,
+    "time": 2947,
+    "timeDay": 338,
+    "timeWeek": 3640,
+    "timeMonth": 1627,
+    "timeYear": 2736,
     "dailyMinutesDown": {
       "2026-01-07": 143,
       "2026-01-09": 189,
@@ -612,16 +612,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/reddit-rss.ambler.kr.ico",
     "slug": "reddit-rss-ambler-kr",
     "status": "down",
-    "uptime": "42.71%",
+    "uptime": "42.69%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.04%",
-    "time": 465,
-    "timeDay": 169,
-    "timeWeek": 248,
-    "timeMonth": 244,
-    "timeYear": 403,
+    "time": 464,
+    "timeDay": 133,
+    "timeWeek": 213,
+    "timeMonth": 243,
+    "timeYear": 402,
     "dailyMinutesDown": {
       "2026-07-29": 1239,
       "2026-07-28": 1440,
@@ -839,8 +839,8 @@
       "2025-12-28": 1440,
       "2025-12-27": 1440,
       "2025-12-26": 1440,
-      "2025-12-25": 1440,
-      "2026-12-24": 244,
+      "2026-12-25": 231,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -996,7 +996,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tiktokrss.ambler.kr.ico",
     "slug": "tiktokrss-ambler-kr",
     "status": "down",
-    "uptime": "30.34%",
+    "uptime": "30.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1007,7 +1007,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 244,
+      "2026-12-25": 231,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1370,8 +1371,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1380,18 +1380,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/monitorss.ambler.kr.ico",
     "slug": "monitorss-ambler-kr",
     "status": "down",
-    "uptime": "48.26%",
+    "uptime": "48.23%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 229,
-    "timeDay": 174,
-    "timeWeek": 166,
+    "timeDay": 132,
+    "timeWeek": 164,
     "timeMonth": 132,
     "timeYear": 203,
     "dailyMinutesDown": {
-      "2026-12-24": 244,
+      "2026-12-25": 231,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -1754,8 +1755,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -1764,18 +1764,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/bluv.ambler.kr.ico",
     "slug": "bluv-ambler-kr",
     "status": "down",
-    "uptime": "22.85%",
+    "uptime": "22.84%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 116,
-    "timeDay": 56,
-    "timeWeek": 65,
+    "timeDay": 49,
+    "timeWeek": 64,
     "timeMonth": 65,
     "timeYear": 89,
     "dailyMinutesDown": {
-      "2026-12-24": 244,
+      "2026-12-25": 231,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -2138,8 +2139,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   }
 ]
